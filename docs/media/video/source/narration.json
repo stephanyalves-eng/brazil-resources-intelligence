@@ -1,0 +1,105 @@
+{
+  "title": "Brazil Resources Intelligence | Signal & Structure",
+  "voice_note": "Each scene is one narration take (narration/scene_<id>.mp3 with character timings); each cue is one subtitle. 'caption' overrides the subtitle text. 'hold' adds seconds at the end of a scene.",
+  "scenes": [
+    {
+      "id": "problem",
+      "cues": [
+        {
+          "id": "01",
+          "text": "Brazil publishes open data on mining, oil and gas."
+        },
+        {
+          "id": "02",
+          "text": "Where does the value come from, and how concentrated is it?"
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "cues": [
+        {
+          "id": "03",
+          "text": "Public records only: ANM mineral sales and royalties, and ANP monthly production."
+        },
+        {
+          "id": "04",
+          "text": "SQL, Python and automated tests feed two Tableau Public dashboards."
+        }
+      ]
+    },
+    {
+      "id": "mining",
+      "cues": [
+        {
+          "id": "05",
+          "text": "Mineral sales rose from sixty-one to two hundred eighty-two billion reais between 2010 and 2025, in nominal terms.",
+          "caption": "Mineral sales rose from R$ 61 bn to R$ 282 bn between 2010 and 2025, in nominal terms."
+        },
+        {
+          "id": "06",
+          "text": "Iron ore's share fell to fifty-seven percent.",
+          "caption": "Iron ore's share fell to 57%."
+        }
+      ]
+    },
+    {
+      "id": "concentration",
+      "cues": [
+        {
+          "id": "07",
+          "text": "Royalties show who pays, and where."
+        },
+        {
+          "id": "08",
+          "text": "Vale pays seventy-one percent of iron ore royalties, and two municipalities in Pará collect thirty percent of the total.",
+          "caption": "Vale pays 71% of iron ore royalties, and two municipalities in Pará collect 30% of the total."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "cues": [
+        {
+          "id": "09",
+          "text": "Duplicate records in February 2024 would have pushed that year's royalty growth from eight to thirteen percent.",
+          "caption": "Duplicate records in February 2024 would have pushed that year's royalty growth from 8% to 13%."
+        },
+        {
+          "id": "10",
+          "text": "The pipeline removes them."
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "cues": [
+        {
+          "id": "11",
+          "text": "Oil output hit a provisional record in September 2026, about four point seven million barrels a day.",
+          "caption": "Oil output hit a provisional record in September 2026, about 4.7 million barrels a day."
+        },
+        {
+          "id": "12",
+          "text": "More than half of the gas is now reinjected, up from nineteen percent in 2010.",
+          "caption": "More than half of the gas is now reinjected, up from 19% in 2010."
+        }
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "close",
+      "cues": [
+        {
+          "id": "13",
+          "text": "Brazil Resources Intelligence. Signal and Structure.",
+          "caption": "Brazil Resources Intelligence. Signal & Structure."
+        },
+        {
+          "id": "14",
+          "text": "Every number comes from an executed query or test."
+        }
+      ]
+    }
+  ]
+}

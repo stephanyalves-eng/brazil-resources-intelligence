@@ -1,0 +1,63 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.161
+Brazil publishes open data on mining, oil and
+gas.
+
+00:00:04.301 --> 00:00:07.655
+Where does the value come from, and how
+concentrated is it?
+
+00:00:08.355 --> 00:00:13.346
+Public records only: ANM mineral sales and
+royalties, and ANP monthly production.
+
+00:00:13.487 --> 00:00:18.536
+SQL, Python and automated tests feed two
+Tableau Public dashboards.
+
+00:00:19.236 --> 00:00:27.188
+Mineral sales rose from R$ 61 bn to R$ 282 bn
+between 2010 and 2025, in nominal terms.
+
+00:00:27.328 --> 00:00:30.299
+Iron ore's share fell to 57%.
+
+00:00:31.000 --> 00:00:33.363
+Royalties show who pays, and where.
+
+00:00:33.403 --> 00:00:40.326
+Vale pays 71% of iron ore royalties, and two
+municipalities in Pará collect 30% of the
+
+00:00:40.326 --> 00:00:40.809
+total.
+
+00:00:41.509 --> 00:00:48.696
+Duplicate records in February 2024 would have
+pushed that year's royalty growth from 8% to
+
+00:00:48.696 --> 00:00:49.015
+13%.
+
+00:00:49.055 --> 00:00:51.133
+The pipeline removes them.
+
+00:00:51.833 --> 00:00:58.087
+Oil output hit a provisional record in
+September 2026, about 4.7 million barrels a
+
+00:00:58.087 --> 00:00:58.392
+day.
+
+00:00:58.532 --> 00:01:04.336
+More than half of the gas is now reinjected,
+up from 19% in 2010.
+
+00:01:05.236 --> 00:01:09.589
+Brazil Resources Intelligence. Signal &
+Structure.
+
+00:01:09.776 --> 00:01:13.792
+Every number comes from an executed query or
+test.
